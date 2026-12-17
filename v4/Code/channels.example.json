@@ -1,0 +1,7 @@
+{
+  "ecg": "ECG",
+  "pcg": "PCG",
+  "ppg_finger": "PPG-Finger",
+  "ppg_ear": "PPG-Ear",
+  "activity": "Activity-Annotations"
+}
