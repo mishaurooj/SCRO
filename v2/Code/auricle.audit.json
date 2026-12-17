@@ -1,0 +1,1715 @@
+{
+  "records": [
+    {
+      "record": "HFC_101_1",
+      "subject": "HFC_101",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 27,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_102_1",
+      "subject": "HFC_102",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_103_1",
+      "subject": "HFC_103",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_106_1",
+      "subject": "HFC_106",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 11,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_108_1",
+      "subject": "HFC_108",
+      "cohort": "HFC",
+      "channels": [],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "missing_activity_annotations"
+    },
+    {
+      "record": "HFC_110_1",
+      "subject": "HFC_110",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_111_1",
+      "subject": "HFC_111",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_114_1",
+      "subject": "HFC_114",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_116_1",
+      "subject": "HFC_116",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 10,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_117_1",
+      "subject": "HFC_117",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_118_1",
+      "subject": "HFC_118",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_121_1",
+      "subject": "HFC_121",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_124_1",
+      "subject": "HFC_124",
+      "cohort": "HFC",
+      "channels": [],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "missing_activity_annotations"
+    },
+    {
+      "record": "HFC_126_1",
+      "subject": "HFC_126",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 17,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_129_1",
+      "subject": "HFC_129",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 30,
+      "usable": 11,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_131_1",
+      "subject": "HFC_131",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_132_1",
+      "subject": "HFC_132",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_133_1",
+      "subject": "HFC_133",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_134_1",
+      "subject": "HFC_134",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 11,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_139_1",
+      "subject": "HFC_139",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_141_1",
+      "subject": "HFC_141",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "no_verified_rest_windows"
+    },
+    {
+      "record": "HFC_142_1",
+      "subject": "HFC_142",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 17,
+      "usable": 7,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_144_1",
+      "subject": "HFC_144",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_145_1",
+      "subject": "HFC_145",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 30,
+      "usable": 10,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_146_1",
+      "subject": "HFC_146",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_147_1",
+      "subject": "HFC_147",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 10,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_148_1",
+      "subject": "HFC_148",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "HFC_149_1",
+      "subject": "HFC_149",
+      "cohort": "HFC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_10_1",
+      "subject": "NCC_10",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_10_2",
+      "subject": "NCC_10",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_11_1",
+      "subject": "NCC_11",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_11_2",
+      "subject": "NCC_11",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_12_1",
+      "subject": "NCC_12",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_12_2",
+      "subject": "NCC_12",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_13_1",
+      "subject": "NCC_13",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 16,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_14_1",
+      "subject": "NCC_14",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 20,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_14_2",
+      "subject": "NCC_14",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_15_1",
+      "subject": "NCC_15",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_15_2",
+      "subject": "NCC_15",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_16_1",
+      "subject": "NCC_16",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_17_1",
+      "subject": "NCC_17",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_17_2",
+      "subject": "NCC_17",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_18_1",
+      "subject": "NCC_18",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 20,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_18_2",
+      "subject": "NCC_18",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_19_1",
+      "subject": "NCC_19",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_19_2",
+      "subject": "NCC_19",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 27,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_1_1",
+      "subject": "NCC_1",
+      "cohort": "NCC",
+      "channels": [],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "missing_activity_annotations"
+    },
+    {
+      "record": "NCC_1_2",
+      "subject": "NCC_1",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_20_1",
+      "subject": "NCC_20",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 16,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_20_2",
+      "subject": "NCC_20",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 30,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_21_1",
+      "subject": "NCC_21",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "no_verified_rest_windows"
+    },
+    {
+      "record": "NCC_21_2",
+      "subject": "NCC_21",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_22_1",
+      "subject": "NCC_22",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 16,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_22_2",
+      "subject": "NCC_22",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 14,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_23_1",
+      "subject": "NCC_23",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_23_2",
+      "subject": "NCC_23",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_24_1",
+      "subject": "NCC_24",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_24_2",
+      "subject": "NCC_24",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_25_1",
+      "subject": "NCC_25",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_25_2",
+      "subject": "NCC_25",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_26_1",
+      "subject": "NCC_26",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 17,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_26_2",
+      "subject": "NCC_26",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_27_1",
+      "subject": "NCC_27",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_27_2",
+      "subject": "NCC_27",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "no_verified_rest_windows"
+    },
+    {
+      "record": "NCC_28_1",
+      "subject": "NCC_28",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 19,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_28_2",
+      "subject": "NCC_28",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_29_1",
+      "subject": "NCC_29",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_2_1",
+      "subject": "NCC_2",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_2_2",
+      "subject": "NCC_2",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 16,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_30_1",
+      "subject": "NCC_30",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_30_2",
+      "subject": "NCC_30",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 27,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_31_1",
+      "subject": "NCC_31",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_31_2",
+      "subject": "NCC_31",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_32_1",
+      "subject": "NCC_32",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 27,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_33_1",
+      "subject": "NCC_33",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_34_1",
+      "subject": "NCC_34",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_34_2",
+      "subject": "NCC_34",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_35_1",
+      "subject": "NCC_35",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_35_2",
+      "subject": "NCC_35",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_36_1",
+      "subject": "NCC_36",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_36_2",
+      "subject": "NCC_36",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 19,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_37_1",
+      "subject": "NCC_37",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 24,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_37_2",
+      "subject": "NCC_37",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_38_1",
+      "subject": "NCC_38",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 32,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_38_2",
+      "subject": "NCC_38",
+      "cohort": "NCC",
+      "channels": [],
+      "rest_windows": 0,
+      "usable": 0,
+      "status": "excluded",
+      "reason": "missing_activity_annotations"
+    },
+    {
+      "record": "NCC_39_1",
+      "subject": "NCC_39",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_39_2",
+      "subject": "NCC_39",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_3_1",
+      "subject": "NCC_3",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 21,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_3_2",
+      "subject": "NCC_3",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_40_1",
+      "subject": "NCC_40",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_40_2",
+      "subject": "NCC_40",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_41_1",
+      "subject": "NCC_41",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 35,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_41_2",
+      "subject": "NCC_41",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_42_1",
+      "subject": "NCC_42",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 11,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_42_2",
+      "subject": "NCC_42",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_4_1",
+      "subject": "NCC_4",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 25,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_4_2",
+      "subject": "NCC_4",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 29,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_5_1",
+      "subject": "NCC_5",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 7,
+      "usable": 7,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_5_2",
+      "subject": "NCC_5",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_6_1",
+      "subject": "NCC_6",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 22,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_6_2",
+      "subject": "NCC_6",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_7_1",
+      "subject": "NCC_7",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 26,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_7_2",
+      "subject": "NCC_7",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_8_1",
+      "subject": "NCC_8",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_8_2",
+      "subject": "NCC_8",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 28,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_9_1",
+      "subject": "NCC_9",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 23,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    },
+    {
+      "record": "NCC_9_2",
+      "subject": "NCC_9",
+      "cohort": "NCC",
+      "channels": [
+        "ECG",
+        "Digital_Stethoscope",
+        "PPG_Finger",
+        "PPG_Ear",
+        "Activity_Annotations"
+      ],
+      "rest_windows": 15,
+      "usable": 12,
+      "status": "included",
+      "reason": null
+    }
+  ],
+  "excluded": [
+    "HFC_108",
+    "HFC_124",
+    "HFC_141"
+  ],
+  "rest_code": 0.0,
+  "records_found": 107,
+  "subjects_found": 70,
+  "records_included": 100,
+  "records_excluded": 7,
+  "subjects_included": 67,
+  "cohort_counts": {
+    "HFC": {
+      "found": 28,
+      "included": 25,
+      "excluded": 3
+    },
+    "NCC": {
+      "found": 42,
+      "included": 42,
+      "excluded": 0
+    }
+  }
+}
